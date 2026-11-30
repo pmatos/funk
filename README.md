@@ -1,5 +1,12 @@
 # Funk
 
+**Funk is frozen.** On 2026-11-30 the human froze funk and moved the work
+to [monk](https://github.com/pmatos/monk). Monk ports funk's Rust code to
+Mojo, and it takes everything else across nearly verbatim: the Lean code, CI,
+AGENTS.md and the docs, with only names changed. Funk's open issues move to
+monk. This repository stays as the reference that checks the port: monk's
+output must match funk's byte for byte.
+
 Funk is a compiler toolchain in the spirit of LLVM: a library to build
 production compilers on. Its intermediate representation (IR) is called fir.
 fir's meaning is being defined formally in [Lean](https://lean-lang.org), a

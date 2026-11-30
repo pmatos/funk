@@ -1,5 +1,9 @@
 # Roadmap
 
+**Funk is frozen** (the human, 2026-11-30). Work continues in
+[monk](https://github.com/pmatos/monk); see the [README](../README.md). This
+page is the roadmap as it stood at the freeze.
+
 What we build next, and in what order. The spec (`docs/spec/`) says what funk
 is; the ADRs (`docs/adrs/`) say what we decided and why. This file sets the
 sequence. Changing it is a direction call: propose it in its own PR and flag it
