@@ -3,6 +3,14 @@
 Funk is a compiler toolchain. GitHub repo: **`pmatos/funk`**. Use this
 owner/repo for every `gh` and GitHub MCP call.
 
+## Funk is frozen
+
+On 2026-11-30 the human froze funk. Work continues in
+[monk](https://github.com/pmatos/monk), a port of funk to Mojo, and funk's
+open issues move there. Do not start work on a funk issue, and open no PR
+here, unless the human asks for it. This repository stays as the reference
+that monk's port is checked against, so its code must not change.
+
 ## How this project is built
 
 A human guides; agents build. The human sets the direction: the spec, the
